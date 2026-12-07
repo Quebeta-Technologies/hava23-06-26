@@ -192,9 +192,14 @@ export const ModernHomePage = () => {
               >
                 <span className="block">{t('home.hero.lineOne', 'Your Progressive')}</span>
                 <span className="gradient-text block animate-gradient bg-gradient-to-r from-hava-red via-accent-orange to-hava-red bg-[length:200%_auto]">
-                  {t('home.hero.lineTwo', 'Mining & Rock Drilling')}
+                  {t('home.hero.lineTwo', 'Mining & Rock')}
                 </span>
-                <span className="block">{t('home.hero.lineThree', 'Partner')}</span>
+                <span className="block">
+                  <span className="gradient-text animate-gradient bg-gradient-to-r from-hava-red via-accent-orange to-hava-red bg-[length:200%_auto]">
+                    {t('home.hero.lineTwoB', 'Drilling')}
+                  </span>{' '}
+                  {t('home.hero.lineThree', 'Partner')}
+                </span>
               </motion.h1>
 
               <motion.p
