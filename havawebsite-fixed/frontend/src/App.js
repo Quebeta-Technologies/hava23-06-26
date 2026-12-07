@@ -11,6 +11,7 @@ import { ServicesPage } from "./pages/ServicesPage";
 import { DealersPage } from "./pages/DealersPage";
 import { GalleryPage } from "./pages/GalleryPage";
 import { ContactPage } from "./pages/ContactPage";
+import { SEO } from "./components/SEO";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -43,6 +44,7 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <ScrollToTop />
+        <SEO />
         <WhatsAppButton />
         <div className="pt-20 lg:pt-[88px]">
           <Routes>
