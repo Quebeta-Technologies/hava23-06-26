@@ -11,6 +11,7 @@ import { ServicesPage } from "./pages/ServicesPage";
 import { DealersPage } from "./pages/DealersPage";
 import { GalleryPage } from "./pages/GalleryPage";
 import { ContactPage } from "./pages/ContactPage";
+import { NotFoundPage } from "./pages/NotFoundPage";
 import { SEO } from "./components/SEO";
 
 const ScrollToTop = () => {
@@ -57,6 +58,7 @@ function App() {
             <Route path="/dealers" element={<DealersPage />} />
             <Route path="/gallery" element={<GalleryPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </div>
       </BrowserRouter>
